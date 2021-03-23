@@ -52,7 +52,7 @@ curl http://localhost:3002/api/v1/todo
 リソースパラメータである _**"date"**_ によって指定された特定の日付に行われる予定の予定データを返す
 
 ```
-curl http://localhost:3002/api/v1/todo/date/
+curl http://localhost:3002/api/v1/todo/date/2021-01-31
 ```
 
 
