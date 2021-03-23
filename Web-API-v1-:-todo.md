@@ -134,6 +134,7 @@ PUT http://endpoint/api/v1/activities/id/[_id]
 
 
 ### リクエストボディの例
+```
 {
   "uid": 1000,
   "content": "going_out",
